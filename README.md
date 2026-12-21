@@ -8,7 +8,7 @@ The application includes JWT-based authentication, role-based access, Razorpay p
 
 **Frontend:** [PizzaHub – Live Application](https://pizzahub-online.vercel.app/)
 
-**GitHub Repository:** [PizzaHub](https://github.com/Harshada-Patil-05/PizzaHub)
+**GitHub Repository:** [PizzaHub](https://github.com/Harshada-Patil-05/PizzaHub-Frigga-Assessment.git)
 
 ## Key Features
 
