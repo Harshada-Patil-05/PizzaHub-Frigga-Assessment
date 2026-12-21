@@ -101,7 +101,7 @@ Install the following before running the project:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Harshada-Patil-05/PizzaHub.git
+git clone https://github.com/Harshada-Patil-05/PizzaHub-Frigga-Assessment.git
 cd PizzaHub
 ```
 
